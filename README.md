@@ -168,6 +168,7 @@ Curated list of awesome open source healthcare software, libraries, tools and re
   * [Intervention Engine](https://github.com/intervention-engine/ie) - Provides a web-application for data-driven team huddles.
   * [SMART Pediatric Growth Chart](https://github.com/smart-on-fhir/growth-chart-app) - Pediatric growth charts.
   * [Simple](https://github.com/simpledotorg/) - For clinicians to track patients with high blood pressure.
+  * [Yuan Doctor](https://www.yuandoctor.com/en/tools/rockall) - Free bedside clinical calculators for licensed clinicians (Rockall, Forrest, PECARN, Ottawa rules, TIMI, GRACE, Caprini, PESI, HEART, NIHSS, qSOFA, GCS, and more); browser-local compute, no PHI upload, not an EMR.
 
 ### PHR
   * [Fasten Health](https://github.com/fastenhealth/fasten-onprem) - open-source, self-hosted, personal/family electronic medical record aggregator
